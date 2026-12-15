@@ -1,0 +1,7 @@
+__pycache__/
+data/
+results/
+.DS_Store
+tartanair_small.tar
+tartanair_small.json
+demo_video.mp4

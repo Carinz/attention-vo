@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+pandas
+opencv-python
+scipy
+matplotlib
+huggingface_hub
